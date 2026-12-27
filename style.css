@@ -164,3 +164,39 @@ h2{font-size:clamp(1.75rem,3.6vw,2.6rem);margin-bottom:10px}
 .js .pipe li:nth-child(6) .dot,.js .pipe li:nth-child(6) path{animation-delay:2.75s}.js .pipe li:nth-child(5):after{animation-delay:2.5s}
 .js .pipe .cur{animation:blink 1.1s steps(1) infinite}
 @media(prefers-reduced-motion:reduce){.js .pipe .dot,.js .pipe .dot svg path,.js .pipe li:after,.js .pipe .cur{animation:none;opacity:1;transform:none;stroke-dashoffset:0}}
+.avatar{width:52px;height:52px;flex:none;border-radius:50%;box-shadow:0 0 0 2px var(--card),0 0 0 3px var(--rule)}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .bt{display:block}
+.brand .bt b{display:block}
+@media(max-width:959px){.avatar{width:40px;height:40px}.brand{flex-direction:row;gap:10px}.brand .bt span{display:none}}
+/* review fixes */
+body:before{opacity:.55}
+:root[data-theme=dark]{--card:#1A2822;--rule:#2F443A;--mark:#6E5F12}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--card:#1A2822;--rule:#2F443A;--mark:#6E5F12}}
+:root[data-theme=dark] body:before{opacity:.7}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body:before{opacity:.7}}
+.brand{flex-direction:column;align-items:flex-start;gap:12px}
+.avatar{width:76px;height:76px}
+.brand .bt b{font-size:1.45rem}
+h1 .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1{text-wrap:balance;max-width:15em}
+.hero{padding-bottom:56px}
+.case{position:relative;border-top-color:var(--acc);margin-top:9px}
+.case:before{content:"";position:absolute;left:22px;top:-10px;width:58px;height:9px;background:var(--card);border:1px solid var(--rule);border-bottom:0;border-top-color:var(--acc);border-radius:4px 4px 0 0}
+.sheet,.pager{max-width:44em}
+.theme{width:44px;padding:0;justify-content:center;font-size:1.1rem;line-height:1;margin-bottom:6px}
+.rail-foot{gap:0}
+@media(max-width:959px){
+.brand{flex-direction:row;align-items:center;gap:10px}
+.avatar{width:38px;height:38px}
+.brand .bt b{font-size:1.125rem}
+.rail{padding:6px 16px;gap:0 12px}
+.rail nav ol{flex-wrap:nowrap;overflow-x:auto;gap:18px;-webkit-overflow-scrolling:touch}
+.rail nav a{min-height:44px;white-space:nowrap}
+.theme{margin:0}
+}
+/* qa fixes: reduced motion + tap targets */
+@media(prefers-reduced-motion:reduce){.js .pipe li:not(:last-child):after,.js .pipe .dot,.js .pipe .dot svg path,.js .pipe .cur,.js .ghost{animation:none!important;opacity:1;transform:none;stroke-dashoffset:0}.js .tick path{transition:none}}
+.big{display:inline-flex;align-items:center;min-height:44px}
+.facts dd a,.links a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:959px){.rail nav a{min-width:44px;justify-content:center}}
