@@ -1,0 +1,32 @@
+# Maisha Tasnim
+
+> Software Quality Assurance (SQA) engineer in Dhaka, Bangladesh, with more than three years of experience in test automation, API testing, SQL database testing, performance testing and log analysis. Works with Playwright, Selenium (Java, TestNG, JUnit), Postman, k6, JMeter and Kibana. Open to remote QA roles and roles in Dhaka. BSc in Information and Communication Engineering from Noakhali Science and Technology University (NSTU).
+
+## Pages
+
+- [Home](https://maishanstuiceqa.github.io/): summary, selected work, tools and latest writing
+- [Work](https://maishanstuiceqa.github.io/work): projects tested (IoT platform, e-commerce, learning management system, audio transcription)
+- [How I test](https://maishanstuiceqa.github.io/about): approach and tools
+- [Writing](https://maishanstuiceqa.github.io/writing): posts on QA, Playwright and AI-assisted testing
+- [Contact](https://maishanstuiceqa.github.io/contact): email, LinkedIn, GitHub
+
+## Projects
+
+- [Therap Connect, IoT-integrated platform](https://maishanstuiceqa.github.io/work-therap-connect-iot-platform): Device workflows, backend processes and APIs: functional, regression, smoke and end-to-end testing with Postman, SQL and Kibana.
+- [APEX, Omnichannel, headless e-commerce platform](https://maishanstuiceqa.github.io/work-apex-ecommerce-platform): Automated test cases, functional and API testing on mobile and PC, and client UAT.
+- [DocIT, AWS-hosted learning management system](https://maishanstuiceqa.github.io/work-docit-learning-management-system): Selenium automation, regression testing, LMS workflows and user permissions.
+- [HQ3, Bangla audio transcription platform](https://maishanstuiceqa.github.io/work-hq3-bangla-audio-transcription): Test plans and test cases, API, functional and regression testing, and transcription accuracy.
+
+## Writing
+
+- [Is Manual QA becoming obsolete?](https://www.linkedin.com/feed/update/urn:li:share:7536463442728296449/): No, but the role is changing. The post lists six skills worth building: testing fundamentals, programming, Playwright, API testing, CI/CD and Git, and AI as a testing assistant.
+- [AI makes coding faster, but are we making software safer?](https://www.linkedin.com/feed/update/urn:li:share:7532432487915118592/): After an AI-assisted fix, QA should ask what else the change could break: impact analysis, dependency mapping, targeted regression, and API and database validation.
+- [Serena + Graphify + Claude Code: a QA engineer's AI toolkit](https://www.linkedin.com/feed/update/urn:li:share:7532106930534825984/): A code knowledge graph shows what a change touches, and symbol-level navigation helps find the tests to update.
+- [Graphify for QA and SDET work](https://www.linkedin.com/feed/update/urn:li:share:7530661398251585536/): A knowledge graph of the codebase saves tokens and supports impact analysis for regression testing.
+- [Playwright: toBeAttached() vs toBeVisible()](https://www.linkedin.com/feed/update/urn:li:share:7497297080177045504/): An element in the DOM is not the same as an element a user can see. Pick the assertion that matches the requirement.
+
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/maishanstuice/
+- GitHub: https://github.com/maishanstuiceqa
+- Email: maisha.nstu.ice@gmail.com
