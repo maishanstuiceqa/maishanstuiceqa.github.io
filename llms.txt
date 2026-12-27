@@ -1,10 +1,10 @@
 # Maisha Tasnim
 
-> Software Quality Assurance (SQA) engineer in Dhaka, Bangladesh, with more than three years of experience in test automation, API testing, SQL database testing, performance testing and log analysis. Works with Playwright, Selenium (Java, TestNG, JUnit), Postman, k6, JMeter and Kibana. Open to remote QA roles and roles in Dhaka. BSc in Information and Communication Engineering from Noakhali Science and Technology University (NSTU).
+> Software Quality Assurance (SQA) engineer in Dhaka, Bangladesh, with more than three years of experience in test automation, API testing, SQL database testing, performance testing and log analysis. Works with Playwright, Selenium (Java, TestNG, JUnit), Postman, k6, JMeter and Kibana. Open to remote QA roles. BSc in Information and Communication Engineering from Noakhali Science and Technology University (NSTU).
 
 ## Pages
 
-- [Home](https://maishanstuiceqa.github.io/): summary, selected work, tools and latest writing
+- [Home](https://maishanstuiceqa.github.io/): summary, case files and latest notes
 - [Work](https://maishanstuiceqa.github.io/work): projects tested (IoT platform, e-commerce, learning management system, audio transcription)
 - [How I test](https://maishanstuiceqa.github.io/about): approach and tools
 - [Writing](https://maishanstuiceqa.github.io/writing): posts on QA, Playwright and AI-assisted testing
